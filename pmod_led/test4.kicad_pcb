@@ -1,7 +1,7 @@
 (kicad_pcb
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(general
 		(thickness 1.6)
 		(legacy_teardrops no)
@@ -80,7 +80,20 @@
 		)
 		(pad_to_mask_clearance 0)
 		(allow_soldermask_bridges_in_footprints no)
-		(tenting front back)
+		(tenting
+			(front yes)
+			(back yes)
+		)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(filling no)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -89,15 +102,12 @@
 			(usegerberattributes yes)
 			(usegerberadvancedattributes yes)
 			(creategerberjobfile yes)
-			(dashed_line_dash_ratio 12.000000)
-			(dashed_line_gap_ratio 3.000000)
+			(dashed_line_dash_ratio 12)
+			(dashed_line_gap_ratio 3)
 			(svgprecision 6)
 			(plotframeref no)
 			(mode 1)
 			(useauxorigin no)
-			(hpglpennumber 1)
-			(hpglpenspeed 20)
-			(hpglpendiameter 15.000000)
 			(pdf_front_fp_property_popups yes)
 			(pdf_back_fp_property_popups yes)
 			(pdf_metadata yes)
@@ -121,25 +131,6 @@
 			(outputdirectory "./")
 		)
 	)
-	(net 0 "")
-	(net 1 "GND")
-	(net 2 "Net-(R5-Pad2)")
-	(net 3 "Net-(D2-Pad2)")
-	(net 4 "Net-(D3-Pad2)")
-	(net 5 "Net-(D4-Pad2)")
-	(net 6 "Net-(D5-Pad2)")
-	(net 7 "Net-(D6-Pad2)")
-	(net 8 "Net-(D7-Pad2)")
-	(net 9 "Net-(D8-Pad2)")
-	(net 10 "Net-(J1-Pad1)")
-	(net 11 "Net-(J1-Pad2)")
-	(net 12 "Net-(J1-Pad3)")
-	(net 13 "Net-(J1-Pad4)")
-	(net 14 "+3V3")
-	(net 15 "Net-(R5-Pad1)")
-	(net 16 "Net-(J1-Pad8)")
-	(net 17 "Net-(J1-Pad9)")
-	(net 18 "Net-(J1-Pad10)")
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "495ae3b1-5965-4b33-870d-a98c20d7a455")
@@ -196,6 +187,7 @@
 		(path "/c525c68d-7dd0-499e-9471-f02d22e0b3d4")
 		(sheetfile "test4.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
@@ -312,7 +304,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 10 "Net-(J1-Pad1)")
+			(net "Net-(J1-Pad1)")
 			(pintype "passive")
 			(uuid "31e8bb90-a691-4964-84c3-b9927d0fc4b4")
 		)
@@ -321,12 +313,12 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 9 "Net-(D8-Pad2)")
+			(net "Net-(D8-Pad2)")
 			(pintype "passive")
 			(uuid "3e8f1b4a-b7c1-4b3a-b762-50c534041ddf")
 		)
 		(embedded_fonts no)
-		(model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -394,6 +386,7 @@
 		(path "/d3f07100-6ec0-407c-bf72-f48827acf79a")
 		(sheetfile "test4.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
@@ -510,7 +503,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 11 "Net-(J1-Pad2)")
+			(net "Net-(J1-Pad2)")
 			(pintype "passive")
 			(uuid "1075a63a-a3bc-4eca-88b6-b39dd3a3e9cb")
 		)
@@ -519,12 +512,12 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 8 "Net-(D7-Pad2)")
+			(net "Net-(D7-Pad2)")
 			(pintype "passive")
 			(uuid "c8eca4eb-733f-4737-938d-2d629eb5fbe5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -592,6 +585,7 @@
 		(path "/b1d1eaa7-e91a-4119-b1a8-62a6c75ac525")
 		(sheetfile "test4.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
@@ -708,7 +702,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 12 "Net-(J1-Pad3)")
+			(net "Net-(J1-Pad3)")
 			(pintype "passive")
 			(uuid "c0338166-186f-4394-a98b-5a021c0e9f10")
 		)
@@ -717,12 +711,12 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 7 "Net-(D6-Pad2)")
+			(net "Net-(D6-Pad2)")
 			(pintype "passive")
 			(uuid "3ebf2a44-64d6-41db-938a-b230cf8cd65b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -790,6 +784,7 @@
 		(path "/33365467-58ca-4f24-b338-0ca9cc5b4b02")
 		(sheetfile "test4.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
@@ -906,7 +901,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 13 "Net-(J1-Pad4)")
+			(net "Net-(J1-Pad4)")
 			(pintype "passive")
 			(uuid "afa2ec55-09ac-4477-b398-070e089e71f0")
 		)
@@ -915,12 +910,12 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 6 "Net-(D5-Pad2)")
+			(net "Net-(D5-Pad2)")
 			(pintype "passive")
 			(uuid "ec05e419-2352-45f8-86e9-b70f736efbb0")
 		)
 		(embedded_fonts no)
-		(model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -988,6 +983,7 @@
 		(path "/571779b3-e1cb-477e-a852-ade609a01dfd")
 		(sheetfile "test4.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.8 -0.735)
 			(end -1.485 -0.735)
@@ -1124,7 +1120,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 1 "GND")
+			(net "GND")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "4f46da88-0846-414f-9739-8c81e974cdef")
@@ -1134,13 +1130,13 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 7 "Net-(D6-Pad2)")
+			(net "Net-(D6-Pad2)")
 			(pinfunction "A")
 			(pintype "passive")
 			(uuid "d52756f5-ac53-44c1-9709-44114c0e7924")
 		)
 		(embedded_fonts no)
-		(model "${KICAD6_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1208,6 +1204,7 @@
 		(path "/b56f7977-1378-48b6-ad37-9202151513d1")
 		(sheetfile "test4.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.8 -0.735)
 			(end -1.485 -0.735)
@@ -1344,7 +1341,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 1 "GND")
+			(net "GND")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "64881c0a-ea4b-4da7-83e9-ee03a781d467")
@@ -1354,13 +1351,13 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 8 "Net-(D7-Pad2)")
+			(net "Net-(D7-Pad2)")
 			(pinfunction "A")
 			(pintype "passive")
 			(uuid "9a68ff83-5793-406d-bb74-187063c797b5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD6_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1428,6 +1425,7 @@
 		(path "/43a7b3bd-6139-4d9a-a0c4-39626723e9c8")
 		(sheetfile "test4.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.8 -0.735)
 			(end -1.485 -0.735)
@@ -1564,7 +1562,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 1 "GND")
+			(net "GND")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "fd7e7af6-305e-4d46-9746-d4451348d381")
@@ -1574,13 +1572,13 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 9 "Net-(D8-Pad2)")
+			(net "Net-(D8-Pad2)")
 			(pinfunction "A")
 			(pintype "passive")
 			(uuid "7235e5ff-6996-44b8-9776-1f240e6bcf3e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD6_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1648,6 +1646,7 @@
 		(path "/93f6c16b-afd2-45f6-88e2-034d55d11a5d")
 		(sheetfile "test4.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.8 -0.735)
 			(end -1.485 -0.735)
@@ -1784,7 +1783,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 1 "GND")
+			(net "GND")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "fb149fcb-8711-406c-9b44-fd8cb50e91fc")
@@ -1794,13 +1793,13 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 6 "Net-(D5-Pad2)")
+			(net "Net-(D5-Pad2)")
 			(pinfunction "A")
 			(pintype "passive")
 			(uuid "f96b2b68-f99c-43d1-9952-3590dab02a59")
 		)
 		(embedded_fonts no)
-		(model "${KICAD6_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1868,6 +1867,7 @@
 		(path "/b0263896-8bf0-4b10-a3b2-23d7ecfb4db2")
 		(sheetfile "test4.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.8 -0.735)
 			(end -1.485 -0.735)
@@ -2004,7 +2004,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 1 "GND")
+			(net "GND")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "68d14cce-5844-468c-baed-c9d1bce10458")
@@ -2014,13 +2014,13 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 3 "Net-(D2-Pad2)")
+			(net "Net-(D2-Pad2)")
 			(pinfunction "A")
 			(pintype "passive")
 			(uuid "185f82b9-e2f8-455d-84cc-75bd12f24738")
 		)
 		(embedded_fonts no)
-		(model "${KICAD6_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2088,6 +2088,7 @@
 		(path "/6c6260f9-ac6d-464a-87a3-f606ee9b9bb8")
 		(sheetfile "test4.kicad_sch")
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 12.64 13.08)
 			(end 6.64 13.08)
@@ -3094,7 +3095,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 10 "Net-(J1-Pad1)")
+			(net "Net-(J1-Pad1)")
 			(pinfunction "Pin_1")
 			(pintype "passive")
 			(uuid "706c4f31-e3a4-4c30-ab20-9096cb8fa9dd")
@@ -3105,7 +3106,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 11 "Net-(J1-Pad2)")
+			(net "Net-(J1-Pad2)")
 			(pinfunction "Pin_2")
 			(pintype "passive")
 			(uuid "e0884c0c-b6c3-47f0-90dc-ad9ce3254c2a")
@@ -3116,7 +3117,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 12 "Net-(J1-Pad3)")
+			(net "Net-(J1-Pad3)")
 			(pinfunction "Pin_3")
 			(pintype "passive")
 			(uuid "36f40bab-2a2f-48fe-a557-0cdf04a3df3e")
@@ -3127,7 +3128,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 13 "Net-(J1-Pad4)")
+			(net "Net-(J1-Pad4)")
 			(pinfunction "Pin_4")
 			(pintype "passive")
 			(uuid "eaba5bf9-32c6-4d9d-86e1-c7fc9ebc018d")
@@ -3138,7 +3139,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 1 "GND")
+			(net "GND")
 			(pinfunction "Pin_5")
 			(pintype "passive")
 			(uuid "1a5c45b2-18c3-4bcc-9164-234961ee7ea1")
@@ -3149,7 +3150,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 14 "+3V3")
+			(net "+3V3")
 			(pinfunction "Pin_6")
 			(pintype "passive")
 			(uuid "e6d2116a-494c-42a6-bc44-003d980ddf41")
@@ -3160,7 +3161,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 15 "Net-(R5-Pad1)")
+			(net "Net-(R5-Pad1)")
 			(pinfunction "Pin_7")
 			(pintype "passive")
 			(uuid "eff1380a-bf39-4a73-880f-69cd0023c203")
@@ -3171,7 +3172,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 16 "Net-(J1-Pad8)")
+			(net "Net-(J1-Pad8)")
 			(pinfunction "Pin_8")
 			(pintype "passive")
 			(uuid "4b6be38b-90e8-4bd6-a476-a640a4bd7765")
@@ -3182,7 +3183,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 17 "Net-(J1-Pad9)")
+			(net "Net-(J1-Pad9)")
 			(pinfunction "Pin_9")
 			(pintype "passive")
 			(uuid "f18f0f2f-09fe-4e32-9973-2f4ef80ed7c0")
@@ -3193,7 +3194,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 18 "Net-(J1-Pad10)")
+			(net "Net-(J1-Pad10)")
 			(pinfunction "Pin_10")
 			(pintype "passive")
 			(uuid "31d79fbb-5f3b-4a7d-bab2-b2fc09ed5323")
@@ -3204,7 +3205,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 1 "GND")
+			(net "GND")
 			(pinfunction "Pin_11")
 			(pintype "passive")
 			(uuid "6da916a8-e425-42f9-9043-0419d0a294d3")
@@ -3215,13 +3216,13 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 14 "+3V3")
+			(net "+3V3")
 			(pinfunction "Pin_12")
 			(pintype "passive")
 			(uuid "c295e2a2-499e-4285-b059-240f6f69240f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD6_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x06_P2.54mm_Horizontal.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x06_P2.54mm_Horizontal.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3289,6 +3290,7 @@
 		(path "/243fd7dd-8b03-4022-a5ac-cbb83d3d829e")
 		(sheetfile "test4.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.8 -0.735)
 			(end -1.485 -0.735)
@@ -3425,7 +3427,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 1 "GND")
+			(net "GND")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "1bdfc0d2-03f1-44b3-9cb5-2142d4992bfb")
@@ -3435,13 +3437,13 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 5 "Net-(D4-Pad2)")
+			(net "Net-(D4-Pad2)")
 			(pinfunction "A")
 			(pintype "passive")
 			(uuid "95f3f356-fc3a-4335-802f-cb47aa585084")
 		)
 		(embedded_fonts no)
-		(model "${KICAD6_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3509,6 +3511,7 @@
 		(path "/eaa05dc6-f1b3-49f1-bf59-c3f58aaf1902")
 		(sheetfile "test4.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
@@ -3625,7 +3628,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 18 "Net-(J1-Pad10)")
+			(net "Net-(J1-Pad10)")
 			(pintype "passive")
 			(uuid "8a578006-81dc-485b-a244-0c1f0be2d5b0")
 		)
@@ -3634,12 +3637,12 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 5 "Net-(D4-Pad2)")
+			(net "Net-(D4-Pad2)")
 			(pintype "passive")
 			(uuid "e8dc6145-5769-45bf-b474-4240e833de26")
 		)
 		(embedded_fonts no)
-		(model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3707,6 +3710,7 @@
 		(path "/5ea20260-b70b-4b45-9975-774e99f1f5b5")
 		(sheetfile "test4.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.8 -0.735)
 			(end -1.485 -0.735)
@@ -3843,7 +3847,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 1 "GND")
+			(net "GND")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "fe460baf-4fc3-44be-970b-186c060130f0")
@@ -3853,13 +3857,13 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 2 "Net-(R5-Pad2)")
+			(net "Net-(R5-Pad2)")
 			(pinfunction "A")
 			(pintype "passive")
 			(uuid "9648bcb6-a4d6-431b-b696-337a5bdb7651")
 		)
 		(embedded_fonts no)
-		(model "${KICAD6_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3927,6 +3931,7 @@
 		(path "/cf058be8-2512-4708-b337-c5303c8db35b")
 		(sheetfile "test4.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
@@ -4043,7 +4048,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 17 "Net-(J1-Pad9)")
+			(net "Net-(J1-Pad9)")
 			(pintype "passive")
 			(uuid "4246bdfe-cfa5-4b3f-8635-a5327a3990fa")
 		)
@@ -4052,12 +4057,12 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 4 "Net-(D3-Pad2)")
+			(net "Net-(D3-Pad2)")
 			(pintype "passive")
 			(uuid "5f851d30-a557-493e-ad5f-2dd6fc382da9")
 		)
 		(embedded_fonts no)
-		(model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4125,6 +4130,7 @@
 		(path "/dd3823c1-0a40-4c98-b79d-37ae45fa4d47")
 		(sheetfile "test4.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
@@ -4241,7 +4247,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 16 "Net-(J1-Pad8)")
+			(net "Net-(J1-Pad8)")
 			(pintype "passive")
 			(uuid "3d60e98c-3923-48a5-9cfb-98b1b53c3052")
 		)
@@ -4250,12 +4256,12 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 3 "Net-(D2-Pad2)")
+			(net "Net-(D2-Pad2)")
 			(pintype "passive")
 			(uuid "ea58b015-fd29-426e-862f-06ee28c5b5f5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4323,6 +4329,7 @@
 		(path "/ad20f587-b54b-4528-8ad3-182473f3e7fe")
 		(sheetfile "test4.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.237258 -0.5225)
 			(end 0.237258 -0.5225)
@@ -4439,7 +4446,7 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 15 "Net-(R5-Pad1)")
+			(net "Net-(R5-Pad1)")
 			(pintype "passive")
 			(uuid "747d0edd-e4f7-4b1e-a36e-dc71f22595e2")
 		)
@@ -4448,12 +4455,12 @@
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 2 "Net-(R5-Pad2)")
+			(net "Net-(R5-Pad2)")
 			(pintype "passive")
 			(uuid "413d3b77-428b-439c-8141-26292a2249e9")
 		)
 		(embedded_fonts no)
-		(model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4521,6 +4528,7 @@
 		(path "/b8611e7c-e846-43d4-a12f-f19add92a957")
 		(sheetfile "test4.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.8 -0.735)
 			(end -1.485 -0.735)
@@ -4657,7 +4665,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 1 "GND")
+			(net "GND")
 			(pinfunction "K")
 			(pintype "passive")
 			(uuid "9a130dde-54b3-4112-b309-3d94d23527de")
@@ -4667,13 +4675,13 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 4 "Net-(D3-Pad2)")
+			(net "Net-(D3-Pad2)")
 			(pinfunction "A")
 			(pintype "passive")
 			(uuid "fe82eba4-ef51-4f04-8ee9-2eaa44076902")
 		)
 		(embedded_fonts no)
-		(model "${KICAD6_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4701,7 +4709,7 @@
 		(end 144.65 90.1125)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 1)
+		(net "GND")
 		(uuid "06d6d265-e325-4f46-b25f-b0d081b3a315")
 	)
 	(segment
@@ -4709,7 +4717,7 @@
 		(end 144.65 89.55)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 1)
+		(net "GND")
 		(uuid "431cc010-de66-4346-a939-9b8e9eee451f")
 	)
 	(segment
@@ -4717,7 +4725,7 @@
 		(end 129 84.885)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 1)
+		(net "GND")
 		(uuid "5d145e89-95dc-4ed2-a76b-1d0b6e813681")
 	)
 	(segment
@@ -4725,7 +4733,7 @@
 		(end 144.6125 89.5125)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 1)
+		(net "GND")
 		(uuid "90835639-88a4-444c-bcc2-33158824eab4")
 	)
 	(segment
@@ -4733,7 +4741,7 @@
 		(end 144.6125 90.15)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 1)
+		(net "GND")
 		(uuid "9a2b36ab-8821-465b-91ae-8317c335dbfd")
 	)
 	(segment
@@ -4741,7 +4749,7 @@
 		(end 144.65 88.9)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 1)
+		(net "GND")
 		(uuid "9da82b71-cbe7-4a25-842e-9d92e2eb9566")
 	)
 	(segment
@@ -4749,7 +4757,7 @@
 		(end 144.65 89.55)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 1)
+		(net "GND")
 		(uuid "a0b3594a-5c15-4c0d-aefd-ff497d73f3cd")
 	)
 	(segment
@@ -4757,7 +4765,7 @@
 		(end 130.85 87.925)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 1)
+		(net "GND")
 		(uuid "d24d47a2-49e2-4a4e-b6a8-6755f6e58eb4")
 	)
 	(segment
@@ -4765,7 +4773,7 @@
 		(end 131.825 88.9)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 1)
+		(net "GND")
 		(uuid "d49f00a1-cfcf-4eed-952e-949e0932d33f")
 	)
 	(segment
@@ -4773,7 +4781,7 @@
 		(end 130.85 86.735)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 1)
+		(net "GND")
 		(uuid "e784fdd4-1e3a-4812-9ee0-dc1eb91c01b4")
 	)
 	(segment
@@ -4781,7 +4789,7 @@
 		(end 140.35 75.25)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 2)
+		(net "Net-(R5-Pad2)")
 		(uuid "2b0b81e1-deb8-40e6-8b59-84ca7895f4a5")
 	)
 	(segment
@@ -4789,7 +4797,7 @@
 		(end 143.023216 82.475)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 2)
+		(net "Net-(R5-Pad2)")
 		(uuid "3c7b4549-3902-4034-9af2-d991732b3f38")
 	)
 	(segment
@@ -4797,7 +4805,7 @@
 		(end 136.35 75.25)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 2)
+		(net "Net-(R5-Pad2)")
 		(uuid "97d3e8e2-f57a-428c-ab8a-bcd6908d56f4")
 	)
 	(segment
@@ -4805,7 +4813,7 @@
 		(end 143.0375 82.489284)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 2)
+		(net "Net-(R5-Pad2)")
 		(uuid "b519dbe7-190e-4b6f-8706-345d32757400")
 	)
 	(via
@@ -4813,7 +4821,17 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net 2)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "Net-(R5-Pad2)")
 		(uuid "0f03a688-6a96-4ada-bf22-2f1e3b0c18a7")
 	)
 	(via
@@ -4821,7 +4839,17 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net 2)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "Net-(R5-Pad2)")
 		(uuid "2f82b670-4014-4e53-b0bd-173b1c30d011")
 	)
 	(segment
@@ -4829,7 +4857,7 @@
 		(end 141.625 76.525)
 		(width 0.25)
 		(layer "B.Cu")
-		(net 2)
+		(net "Net-(R5-Pad2)")
 		(uuid "569cb3d8-9954-43e7-b5cf-febec9673edb")
 	)
 	(segment
@@ -4837,7 +4865,7 @@
 		(end 141.625 82.475)
 		(width 0.25)
 		(layer "B.Cu")
-		(net 2)
+		(net "Net-(R5-Pad2)")
 		(uuid "744110a1-1daa-41cb-b19e-9fa5262e841c")
 	)
 	(segment
@@ -4845,7 +4873,7 @@
 		(end 143.0375 85.042855)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 3)
+		(net "Net-(D2-Pad2)")
 		(uuid "1daa725f-ba5f-40a5-b50d-e11a757dba75")
 	)
 	(segment
@@ -4853,7 +4881,7 @@
 		(end 143.030355 85.05)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 3)
+		(net "Net-(D2-Pad2)")
 		(uuid "3224598c-07e4-47c1-9445-f4ed6576ed45")
 	)
 	(segment
@@ -4861,7 +4889,7 @@
 		(end 136.716667 79.475)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 3)
+		(net "Net-(D2-Pad2)")
 		(uuid "b1f3fa11-edd2-475a-973a-3544ddedbc7a")
 	)
 	(segment
@@ -4869,7 +4897,7 @@
 		(end 139.975 79.475)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 3)
+		(net "Net-(D2-Pad2)")
 		(uuid "dc963e70-ec6a-4874-9c0d-f9a2bf816853")
 	)
 	(via
@@ -4877,7 +4905,17 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net 3)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "Net-(D2-Pad2)")
 		(uuid "184d5ed2-5eba-47d1-b393-fd7a41b77173")
 	)
 	(via
@@ -4885,7 +4923,17 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net 3)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "Net-(D2-Pad2)")
 		(uuid "287cc716-1301-4979-9e3e-66150208bccf")
 	)
 	(segment
@@ -4893,7 +4941,7 @@
 		(end 141.275 85.05)
 		(width 0.25)
 		(layer "B.Cu")
-		(net 3)
+		(net "Net-(D2-Pad2)")
 		(uuid "4c46bdb2-7409-432c-9dc5-c318d08373ab")
 	)
 	(segment
@@ -4901,7 +4949,7 @@
 		(end 139.975 83.75)
 		(width 0.25)
 		(layer "B.Cu")
-		(net 3)
+		(net "Net-(D2-Pad2)")
 		(uuid "ae53446e-b6e1-4584-9e7d-d3f689fbb4c4")
 	)
 	(segment
@@ -4909,7 +4957,7 @@
 		(end 137.5 83.475)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 4)
+		(net "Net-(D3-Pad2)")
 		(uuid "16173b0d-7c91-474a-9577-dfc26e2604d1")
 	)
 	(segment
@@ -4917,7 +4965,7 @@
 		(end 139.403574 87.596426)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 4)
+		(net "Net-(D3-Pad2)")
 		(uuid "1a4cbe25-363d-4872-84dd-029dff9b5757")
 	)
 	(segment
@@ -4925,7 +4973,7 @@
 		(end 143.0375 87.596426)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 4)
+		(net "Net-(D3-Pad2)")
 		(uuid "8fa7be3e-8e6b-41e9-b6af-aa00243d0bae")
 	)
 	(segment
@@ -4933,7 +4981,7 @@
 		(end 135.466666 81.441666)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 4)
+		(net "Net-(D3-Pad2)")
 		(uuid "faebe7c4-ffa2-4980-8aa2-0ea1b310864f")
 	)
 	(via
@@ -4941,7 +4989,17 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net 4)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "Net-(D3-Pad2)")
 		(uuid "526a8cd5-ea12-4904-b7ac-c5c34c9b4984")
 	)
 	(via
@@ -4949,7 +5007,17 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net 4)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "Net-(D3-Pad2)")
 		(uuid "8baac0a8-2a99-4c10-9268-f855239879cf")
 	)
 	(segment
@@ -4957,7 +5025,7 @@
 		(end 139.375 87.625)
 		(width 0.25)
 		(layer "B.Cu")
-		(net 4)
+		(net "Net-(D3-Pad2)")
 		(uuid "5d0dd283-abec-4792-a310-84e657d28455")
 	)
 	(segment
@@ -4965,7 +5033,7 @@
 		(end 137.5 85.75)
 		(width 0.25)
 		(layer "B.Cu")
-		(net 4)
+		(net "Net-(D3-Pad2)")
 		(uuid "6c128eec-74b2-416e-8d50-2d5ea3d55f2d")
 	)
 	(segment
@@ -4973,7 +5041,7 @@
 		(end 143.0125 90.175)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 5)
+		(net "Net-(D4-Pad2)")
 		(uuid "4f01254b-8495-44f8-aabf-99ba3de60b98")
 	)
 	(segment
@@ -4981,7 +5049,7 @@
 		(end 134.825 85.575)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 5)
+		(net "Net-(D4-Pad2)")
 		(uuid "7d6d0420-669c-4b35-ac61-583ba7f2be91")
 	)
 	(segment
@@ -4989,7 +5057,7 @@
 		(end 136.95 87.7)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 5)
+		(net "Net-(D4-Pad2)")
 		(uuid "bb1bc2bc-9ba0-4600-b193-1d3763aa2dbc")
 	)
 	(segment
@@ -4997,7 +5065,7 @@
 		(end 143.0375 90.15)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 5)
+		(net "Net-(D4-Pad2)")
 		(uuid "efea6071-5d79-4318-9bb5-836460c3a7b3")
 	)
 	(via
@@ -5005,7 +5073,17 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net 5)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "Net-(D4-Pad2)")
 		(uuid "4f1e3147-232d-427a-bc3b-63fd76086398")
 	)
 	(via
@@ -5013,7 +5091,17 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net 5)
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "Net-(D4-Pad2)")
 		(uuid "f417a347-def6-44f8-beb0-1ccd290d88f0")
 	)
 	(segment
@@ -5021,7 +5109,7 @@
 		(end 136.95 88.375)
 		(width 0.25)
 		(layer "B.Cu")
-		(net 5)
+		(net "Net-(D4-Pad2)")
 		(uuid "b5c6838f-31fd-4f97-876f-23552ceda824")
 	)
 	(segment
@@ -5029,7 +5117,7 @@
 		(end 138.75 90.175)
 		(width 0.25)
 		(layer "B.Cu")
-		(net 5)
+		(net "Net-(D4-Pad2)")
 		(uuid "c9754361-70e4-403f-b20b-5becb90f084b")
 	)
 	(segment
@@ -5037,7 +5125,7 @@
 		(end 140.775 84)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 6)
+		(net "Net-(D5-Pad2)")
 		(uuid "0cf60d27-79a2-4888-9405-836b29cdc8b9")
 	)
 	(segment
@@ -5045,7 +5133,7 @@
 		(end 142.789287 79.935713)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 6)
+		(net "Net-(D5-Pad2)")
 		(uuid "14f09e1d-2315-493c-b54a-ab2fc0a803cc")
 	)
 	(segment
@@ -5053,7 +5141,7 @@
 		(end 140.775 81.95)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 6)
+		(net "Net-(D5-Pad2)")
 		(uuid "15ade7dd-7e3a-455f-ae6a-1704d38849c1")
 	)
 	(segment
@@ -5061,7 +5149,7 @@
 		(end 143.0375 79.935713)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 6)
+		(net "Net-(D5-Pad2)")
 		(uuid "c762d57b-7af2-4484-8e00-db5db9d0c204")
 	)
 	(segment
@@ -5069,7 +5157,7 @@
 		(end 139.95 81.5)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 7)
+		(net "Net-(D6-Pad2)")
 		(uuid "184121b1-f0b0-43f0-8cd8-9120b732f15b")
 	)
 	(segment
@@ -5077,7 +5165,7 @@
 		(end 143.0375 77.382142)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 7)
+		(net "Net-(D6-Pad2)")
 		(uuid "3ba42ca6-a2ad-4aec-8507-36f17af999f1")
 	)
 	(segment
@@ -5085,7 +5173,7 @@
 		(end 141.075 80.375)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 7)
+		(net "Net-(D6-Pad2)")
 		(uuid "55c5b483-d5d9-4e21-a14d-e762616e7817")
 	)
 	(segment
@@ -5093,7 +5181,7 @@
 		(end 141.942858 77.382142)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 7)
+		(net "Net-(D6-Pad2)")
 		(uuid "571aafa0-01f7-4e2c-bb71-3afeb0442118")
 	)
 	(segment
@@ -5101,7 +5189,7 @@
 		(end 141.075 78.25)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 7)
+		(net "Net-(D6-Pad2)")
 		(uuid "9f6cb979-c57d-491e-84d5-8a95f1b0b144")
 	)
 	(segment
@@ -5109,7 +5197,7 @@
 		(end 140.8 77.125)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 8)
+		(net "Net-(D7-Pad2)")
 		(uuid "00695edd-2c3d-48e4-a845-5e824f572441")
 	)
 	(segment
@@ -5117,7 +5205,7 @@
 		(end 140.8 75.9)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 8)
+		(net "Net-(D7-Pad2)")
 		(uuid "5114c436-d607-4de9-9f25-5e4e1ed18360")
 	)
 	(segment
@@ -5125,7 +5213,7 @@
 		(end 143.0375 74.828571)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 8)
+		(net "Net-(D7-Pad2)")
 		(uuid "a9c702e4-e7d4-4597-8ddb-7abbbfae7ff3")
 	)
 	(segment
@@ -5133,7 +5221,7 @@
 		(end 140.3 77.625)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 8)
+		(net "Net-(D7-Pad2)")
 		(uuid "c9d19776-6343-4ad6-a6c0-96b92a222327")
 	)
 	(segment
@@ -5141,7 +5229,7 @@
 		(end 141.871429 74.828571)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 8)
+		(net "Net-(D7-Pad2)")
 		(uuid "db2ec0f0-f828-4282-b396-f1e09e80d609")
 	)
 	(segment
@@ -5149,7 +5237,7 @@
 		(end 143.0375 72.275)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 9)
+		(net "Net-(D8-Pad2)")
 		(uuid "7a2b8220-d4a7-44a3-9d36-70cc62802c71")
 	)
 	(segment
@@ -5157,7 +5245,7 @@
 		(end 140.225 73.75)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 9)
+		(net "Net-(D8-Pad2)")
 		(uuid "f80cf403-6dc3-4a2f-9dfa-c169b9d1cf08")
 	)
 	(segment
@@ -5165,7 +5253,7 @@
 		(end 141.7 72.275)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 9)
+		(net "Net-(D8-Pad2)")
 		(uuid "fc460174-0862-4559-beab-b4d3f1211f9c")
 	)
 	(segment
@@ -5173,7 +5261,7 @@
 		(end 137.75 73.75)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 10)
+		(net "Net-(J1-Pad1)")
 		(uuid "26e7092f-8388-4312-8e53-73b7c8590535")
 	)
 	(segment
@@ -5181,7 +5269,7 @@
 		(end 131.425 72.3)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 10)
+		(net "Net-(J1-Pad1)")
 		(uuid "33086c7a-018c-4ff1-b307-a6d0c0aa945d")
 	)
 	(segment
@@ -5189,7 +5277,7 @@
 		(end 136.725 72.3)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 10)
+		(net "Net-(J1-Pad1)")
 		(uuid "a6ef37b4-5bb4-476c-91ac-7fae4c23ee13")
 	)
 	(segment
@@ -5197,7 +5285,7 @@
 		(end 137.75 73.325)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 10)
+		(net "Net-(J1-Pad1)")
 		(uuid "abbe786a-895b-4d8e-a692-03f443851df7")
 	)
 	(segment
@@ -5205,7 +5293,7 @@
 		(end 129.85 76.415)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 11)
+		(net "Net-(J1-Pad2)")
 		(uuid "25cd25a9-76e6-41cf-b4cb-c9fec454584a")
 	)
 	(segment
@@ -5213,7 +5301,7 @@
 		(end 136.54 76.415)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 11)
+		(net "Net-(J1-Pad2)")
 		(uuid "73e77565-04f6-43d8-bf09-6e67d557f583")
 	)
 	(segment
@@ -5221,7 +5309,7 @@
 		(end 137.75 77.625)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 11)
+		(net "Net-(J1-Pad2)")
 		(uuid "c550362c-7229-4015-b632-d2dcba38c09b")
 	)
 	(segment
@@ -5229,7 +5317,7 @@
 		(end 136.055 79.805)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 12)
+		(net "Net-(J1-Pad3)")
 		(uuid "4e5c7ee6-003a-4111-bd9d-68c4e2f5d0f1")
 	)
 	(segment
@@ -5237,7 +5325,7 @@
 		(end 137.75 81.5)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 12)
+		(net "Net-(J1-Pad3)")
 		(uuid "aa99b6c5-c419-4c17-9195-4e0ac15e7e0b")
 	)
 	(segment
@@ -5245,7 +5333,7 @@
 		(end 137.75 85.375)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 13)
+		(net "Net-(J1-Pad4)")
 		(uuid "2181e56d-b401-4976-bd46-0058b883fdc8")
 	)
 	(segment
@@ -5253,7 +5341,7 @@
 		(end 131.695 82.345)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 13)
+		(net "Net-(J1-Pad4)")
 		(uuid "98ac7356-7561-47e8-8639-d080368b0716")
 	)
 	(segment
@@ -5261,7 +5349,7 @@
 		(end 136.075 83.7)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 13)
+		(net "Net-(J1-Pad4)")
 		(uuid "b5660cdf-4faf-4673-a3e8-a49f6d7972f8")
 	)
 	(segment
@@ -5269,7 +5357,7 @@
 		(end 133.05 83.7)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 13)
+		(net "Net-(J1-Pad4)")
 		(uuid "d7f968f5-4266-4c5f-b672-322580209964")
 	)
 	(segment
@@ -5277,7 +5365,7 @@
 		(end 131.000489 75.899511)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 15)
+		(net "Net-(R5-Pad1)")
 		(uuid "0fe90639-3b8c-414c-857a-feac1ffc167e")
 	)
 	(segment
@@ -5285,7 +5373,7 @@
 		(end 127.634511 75.899511)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 15)
+		(net "Net-(R5-Pad1)")
 		(uuid "38e2ca38-de25-45e2-8dd6-bc5934f2e0bb")
 	)
 	(segment
@@ -5293,7 +5381,7 @@
 		(end 133.175 73.725)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 15)
+		(net "Net-(R5-Pad1)")
 		(uuid "c782eb2b-b3f6-4009-a0b9-9ed4e42aac5d")
 	)
 	(segment
@@ -5301,7 +5389,7 @@
 		(end 127.634511 78.439511)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 16)
+		(net "Net-(J1-Pad8)")
 		(uuid "32a52ef0-4e9d-43c3-bba8-9b9fbaa78916")
 	)
 	(segment
@@ -5309,7 +5397,7 @@
 		(end 132.318822 78.439511)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 16)
+		(net "Net-(J1-Pad8)")
 		(uuid "73392b8c-fbe6-421a-a161-503a015780cb")
 	)
 	(segment
@@ -5317,7 +5405,7 @@
 		(end 133.175 77.583333)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 16)
+		(net "Net-(J1-Pad8)")
 		(uuid "76589c6c-e4f2-4a46-bf18-78862914a694")
 	)
 	(segment
@@ -5325,7 +5413,7 @@
 		(end 127.634511 80.979511)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 17)
+		(net "Net-(J1-Pad9)")
 		(uuid "53434ad5-2636-41c1-b5c2-e0b5995c8299")
 	)
 	(segment
@@ -5333,7 +5421,7 @@
 		(end 133.175 81.441666)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 17)
+		(net "Net-(J1-Pad9)")
 		(uuid "aad7d893-3637-4dd5-8b97-441b263f0bca")
 	)
 	(segment
@@ -5341,7 +5429,7 @@
 		(end 132.712845 80.979511)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 17)
+		(net "Net-(J1-Pad9)")
 		(uuid "ca19fc32-15bc-4544-aa90-379563b11768")
 	)
 	(segment
@@ -5349,7 +5437,7 @@
 		(end 131.394511 83.519511)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 18)
+		(net "Net-(J1-Pad10)")
 		(uuid "07c994f1-6e73-485e-bc7a-6d39a02bf85f")
 	)
 	(segment
@@ -5357,7 +5445,7 @@
 		(end 127.634511 83.519511)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 18)
+		(net "Net-(J1-Pad10)")
 		(uuid "70e80824-94d6-45b4-8fd1-7383ca7c361a")
 	)
 	(segment
@@ -5365,7 +5453,7 @@
 		(end 133.175 85.3)
 		(width 0.25)
 		(layer "F.Cu")
-		(net 18)
+		(net "Net-(J1-Pad10)")
 		(uuid "757ba1c1-b43e-448c-8f9d-b9f213444ad2")
 	)
 	(embedded_fonts no)
