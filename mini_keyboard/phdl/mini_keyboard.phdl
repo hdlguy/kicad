@@ -1,0 +1,83 @@
+import kb_parts.*;
+
+
+subdesign switch_logic {
+    port col;
+    port row;
+
+    net anode;
+
+    inst mxswitch of MX1A-11NN { P1 = col;   b = anode; }
+    inst diode of 1N4148W { A = anode; K = row; }
+}
+
+design mini_keyboard {
+    info {"one-handed keyboard"}
+
+    net gnd;
+    net[1:6] row;
+    net[1:7] col;
+
+    subinst(1:6) rw of switch_logic "RW" {
+    }
+
+}
+
+#######################
+subdesign key {
+    port row; port col;
+    inst sw of MX_HOTSWAP { a = col; b = n; }
+    inst d  of D_SOD123   { a = n;   k = row; }   // n: internal net
+}
+
+design mini_keyboard {
+    net row[1:6]; net col[1:7];
+    subinst(1:7) r1 of key { row = <row[1]>; combine(col) = col[1:7]; }
+    ...
+}
+
+########################3
+
+
+// Two-channel inverting preamp: gain = -rf/rin, biased at mid-supply.
+import parts.*;
+
+// One amplifier channel: the gain-setting resistors around an op-amp half.
+subdesign gain_stage {
+    port in;       // signal input
+    port in_n;     // op-amp inverting input
+    port out;      // op-amp output
+
+    inst rin of R_0603 { VALUE = "10k";  a = in;   b = in_n; }
+    inst rf  of R_0603 { VALUE = "100k"; a = in_n; b = out;  }
+}
+
+design preamp {
+    info { "Two-channel inverting preamp, gain -10 (channel 2: -4.7)." }
+
+    net vcc, gnd, vref;
+    net[1:2] in, out, in_n;
+
+    inst u1 of LM358 {
+        out = out; in_n = in_n; in_p = <vref>;
+        vcc = vcc; gnd = gnd;
+    }
+
+    // Mid-supply reference: a 10k/10k divider, filtered.
+    inst(1:2) rdiv of R_0603 { VALUE = "10k"; combine(a) = {vcc, gnd}; b = <vref>; }
+    inst cref of C_0603 { VALUE = "1u";   a = vref; b = gnd; }
+    inst cdec of C_0603 { VALUE = "100n"; a = vcc;  b = gnd; }
+
+    inst j_pwr of HDR_1x03 { p = {vcc, gnd, vref}; }
+    inst j_in  of HDR_1x03 { p = {in[1], in[2], gnd}; }
+    inst j_out of HDR_1x03 { p = {out[1], out[2], gnd}; }
+
+    // Channel 1 is ch(1), channel 2 is ch(2); combine() spreads the vectors across them.
+    // ("CH" is a refdes prefix, used only with --refdes phdl.)
+    subinst(1:2) ch of gain_stage "CH" {
+        combine(in) = in;
+        combine(in_n) = in_n;
+        combine(out) = out;
+        this(2).rf.VALUE = "47k";
+    }
+}
