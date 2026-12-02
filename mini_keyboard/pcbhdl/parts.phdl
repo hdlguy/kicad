@@ -1,0 +1,27 @@
+// parts for the mini_keyboard project
+
+package kb_parts {
+
+    // NKRO diodes
+    device 1N4148W {
+        attr REFPREFIX = "D";
+        attr LIBRARY   = "Diode_SMD";
+        attr FOOTPRINT = "D_SOD-123";
+        attr VALUE     = "";
+        passpin A = {2};
+        passpin K = {1};
+    }
+
+    // cherry switch
+    device MX1A-11NN {
+        attr REFPREFIX = "SW";
+        attr LIBRARY   = "pedrolib";
+        attr FOOTPRINT = "CHERRY_MX1A-11NN_SWITCH";
+        attr VALUE     = "";
+        passpin P1 = {1};
+        passpin P2 = {2};
+    }
+    
+}
+
+
